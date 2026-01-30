@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Music Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>🎧 AI Music Chatbot</h1>
+
+    <input type="text" id="moodInput" placeholder="happy telugu">
+    <button onclick="getSongs()">Send</button>
+
+    <h2>🎵 Suggested Songs:</h2>
+    <div id="songsList"></div>
+
+    <h2 id="nowPlaying"></h2>
+    <div id="downloadLink"></div>
+
+    <script>
+        function getSongs() {
+            const mood = document.getElementById("moodInput").value;
+
+            fetch("/get_songs", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ mood: mood })
+            })
+            .then(res => res.json())
+            .then(data => {
+                const list = document.getElementById("songsList");
+                list.innerHTML = "";
+
+                data.forEach(song => {
+                    const btn = document.createElement("button");
+                    btn.innerText = song.name;
+                    btn.onclick = () => showDownload(song);
+                    list.appendChild(btn);
+                    list.appendChild(document.createElement("br"));
+                });
+            });
+        }
+
+        function showDownload(song) {
+            document.getElementById("nowPlaying").innerText =
+                "🎧 Selected Song: " + song.name;
+
+            document.getElementById("downloadLink").innerHTML = `
+                <a href="${song.file}" download>
+                    ⬇️ Download ${song.name}
+                </a>
+            `;
+        }
+    </script>
+
+</body>
+</html>

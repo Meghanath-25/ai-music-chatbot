@@ -1,0 +1,426 @@
+{
+  "english": {
+    "happy": [
+      {
+        "name": "Happy",
+        "file": "/static/songs/english/happy/happy.mp3"
+      },
+      {
+        "name": "Uptown Funk",
+        "file": "/static/songs/english/happy/uptown_funk.mp3"
+      },
+      {
+        "name": "Can't Stop The Feeling",
+        "file": "/static/songs/english/happy/cant_stop.mp3"
+      },
+      {
+        "name": "Sugar",
+        "file": "/static/songs/english/happy/sugar.mp3"
+      },
+      {
+        "name": "On Top Of The World",
+        "file": "/static/songs/english/happy/on_top.mp3"
+      },
+      {
+        "name": "Firework",
+        "file": "/static/songs/english/happy/firework.mp3"
+      },
+      {
+        "name": "Shake It Off",
+        "file": "/static/songs/english/happy/shake_it_off.mp3"
+      },
+      {
+        "name": "Roar",
+        "file": "/static/songs/english/happy/roar.mp3"
+      },
+      {
+        "name": "Good Time",
+        "file": "/static/songs/english/happy/good_time.mp3"
+      },
+      {
+        "name": "Best Day Of My Life",
+        "file": "/static/songs/english/happy/best_day.mp3"
+      }
+    ],
+    "sad": [
+      {
+        "name": "Someone Like You",
+        "file": "/static/songs/english/sad/someone_like_you.mp3"
+      },
+      {
+        "name": "Fix You",
+        "file": "/static/songs/english/sad/fix_you.mp3"
+      },
+      {
+        "name": "Let Her Go",
+        "file": "/static/songs/english/sad/let_her_go.mp3"
+      },
+      {
+        "name": "Happier",
+        "file": "/static/songs/english/sad/happier.mp3"
+      },
+      {
+        "name": "Arcade",
+        "file": "/static/songs/english/sad/arcade.mp3"
+      },
+      {
+        "name": "Jealous",
+        "file": "/static/songs/english/sad/jealous.mp3"
+      },
+      {
+        "name": "Say Something",
+        "file": "/static/songs/english/sad/say_something.mp3"
+      },
+      {
+        "name": "Let Me Down Slowly",
+        "file": "/static/songs/english/sad/let_me_down.mp3"
+      },
+      {
+        "name": "All I Want",
+        "file": "/static/songs/english/sad/all_i_want.mp3"
+      },
+      {
+        "name": "When I Was Your Man",
+        "file": "/static/songs/english/sad/when_i_was.mp3"
+      }
+    ],
+    "romantic": [
+      {
+        "name": "Perfect",
+        "file": "/static/songs/english/romantic/perfect.mp3"
+      },
+      {
+        "name": "All of Me",
+        "file": "/static/songs/english/romantic/all_of_me.mp3"
+      },
+      {
+        "name": "Thinking Out Loud",
+        "file": "/static/songs/english/romantic/thinking_out_loud.mp3"
+      },
+      {
+        "name": "A Thousand Years",
+        "file": "/static/songs/english/romantic/thousand_years.mp3"
+      },
+      {
+        "name": "Photograph",
+        "file": "/static/songs/english/romantic/photograph.mp3"
+      },
+      {
+        "name": "Say You Won't Let Go",
+        "file": "/static/songs/english/romantic/say_you_wont.mp3"
+      },
+      {
+        "name": "Until I Found You",
+        "file": "/static/songs/english/romantic/until_i_found.mp3"
+      },
+      {
+        "name": "Love Me Like You Do",
+        "file": "/static/songs/english/romantic/love_me_like_you_do.mp3"
+      },
+      {
+        "name": "Just The Way You Are",
+        "file": "/static/songs/english/romantic/just_the_way.mp3"
+      },
+      {
+        "name": "I Wanna Be Yours",
+        "file": "/static/songs/english/romantic/i_wanna_be_yours.mp3"
+      }
+    ],
+    "energetic": [
+      {
+        "name": "Believer",
+        "file": "/static/songs/english/energetic/believer.mp3"
+      },
+      {
+        "name": "Thunder",
+        "file": "/static/songs/english/energetic/thunder.mp3"
+      },
+      {
+        "name": "Lose Yourself",
+        "file": "/static/songs/english/energetic/lose_yourself.mp3"
+      },
+      {
+        "name": "Hall Of Fame",
+        "file": "/static/songs/english/energetic/hall_of_fame.mp3"
+      },
+      {
+        "name": "Stronger",
+        "file": "/static/songs/english/energetic/stronger.mp3"
+      },
+      {
+        "name": "Remember The Name",
+        "file": "/static/songs/english/energetic/remember_the_name.mp3"
+      },
+      {
+        "name": "Eye Of The Tiger",
+        "file": "/static/songs/english/energetic/eye_of_the_tiger.mp3"
+      },
+      {
+        "name": "Centuries",
+        "file": "/static/songs/english/energetic/centuries.mp3"
+      },
+      {
+        "name": "Power",
+        "file": "/static/songs/english/energetic/power.mp3"
+      },
+      {
+        "name": "Run Boy Run",
+        "file": "/static/songs/english/energetic/run_boy_run.mp3"
+      }
+    ],
+    "relaxed": [
+      {
+        "name": "Let It Be",
+        "file": "/static/songs/english/relaxed/let_it_be.mp3"
+      },
+      {
+        "name": "Yellow",
+        "file": "/static/songs/english/relaxed/yellow.mp3"
+      },
+      {
+        "name": "Ocean Eyes",
+        "file": "/static/songs/english/relaxed/ocean_eyes.mp3"
+      },
+      {
+        "name": "Lovely",
+        "file": "/static/songs/english/relaxed/lovely.mp3"
+      },
+      {
+        "name": "Gravity",
+        "file": "/static/songs/english/relaxed/gravity.mp3"
+      },
+      {
+        "name": "River",
+        "file": "/static/songs/english/relaxed/river.mp3"
+      },
+      {
+        "name": "Someone You Loved",
+        "file": "/static/songs/english/relaxed/someone_you_loved.mp3"
+      },
+      {
+        "name": "Better Now",
+        "file": "/static/songs/english/relaxed/better_now.mp3"
+      },
+      {
+        "name": "Let Me Love You",
+        "file": "/static/songs/english/relaxed/let_me_love_you.mp3"
+      },
+      {
+        "name": "Perfect Acoustic",
+        "file": "/static/songs/english/relaxed/perfect_acoustic.mp3"
+      }
+    ]
+  },
+  "telugu": {
+    "happy": [
+      {
+        "name": "Butta Bomma",
+        "file": "/static/songs/telugu/happy/butta_bomma.mp3.mp3"
+      },
+      {
+        "name": "Ramuloo Ramulaa",
+        "file": "/static/songs/telugu/happy/ramuloo_ramuloo.mp3"
+      },
+      {
+        "name": "Saranga Dariya",
+        "file": "/static/songs/telugu/happy/saranga_dariya.mp3"
+      },
+      {
+        "name": "Top Lesi Poddi",
+        "file": "/static/songs/telugu/happy/top_lesi_poddi.mp3"
+      },
+      {
+        "name": "Mind Block",
+        "file": "/static/songs/telugu/happy/mind_block.mp3"
+      },
+      {
+        "name": "Seeti Maar",
+        "file": "/static/songs/telugu/happy/seeti_maar.mp3"
+      },
+      {
+        "name": "Dhoom Dhaam",
+        "file": "/static/songs/telugu/happy/dhoom_dhaam.mp3"
+      },
+      {
+        "name": "Pakka Local",
+        "file": "/static/songs/telugu/happy/pakka_local.mp3"
+      },
+      {
+        "name": "Blockbuster",
+        "file": "/static/songs/telugu/happy/blockbuster.mp3"
+      },
+      {
+        "name": "Swing Zara",
+        "file": "/static/songs/telugu/happy/swing_zara.mp3"
+      }
+    ],
+    "sad": [
+      {
+        "name": "Oosupodu",
+        "file": "/static/songs/telugu/sad/oosupodu.mp3"
+      },
+      {
+        "name": "Kanulanu Thaake",
+        "file": "/static/songs/telugu/sad/kanulanu_thaake.mp3"
+      },
+      {
+        "name": "Adiga Adiga",
+        "file": "/static/songs/telugu/sad/adiga_adiga.mp3"
+      },
+      {
+        "name": "Ee Hridayam",
+        "file": "/static/songs/telugu/sad/ee_hridayam.mp3"
+      },
+      {
+        "name": "Uppenantha",
+        "file": "/static/songs/telugu/sad/uppenantha.mp3"
+      },
+      {
+        "name": "Jabilli Kosam",
+        "file": "/static/songs/telugu/sad/jabilli_kosam.mp3"
+      },
+      {
+        "name": "Prema O Prema",
+        "file": "/static/songs/telugu/sad/prema_o_prema.mp3"
+      },
+      {
+        "name": "Gundammagari Manavadu",
+        "file": "/static/songs/telugu/sad/gundammagari_manavadu.mp3"
+      },
+      {
+        "name": "Nijangaa Nenena",
+        "file": "/static/songs/telugu/sad/nijangaa_nenena.mp3"
+      },
+      {
+        "name": "Yuvathaku Palikina",
+        "file": "/static/songs/telugu/sad/yuvathaku_palikina.mp3"
+      }
+    ],
+    "romantic": [
+      {
+        "name": "Inkem Inkem Inkem Kaavaale",
+        "file": "/static/songs/telugu/romantic/inkem_inkem.mp3"
+      },
+      {
+        "name": "Samajavaragamana",
+        "file": "/static/songs/telugu/romantic/samajavaragamana.mp3"
+      },
+      {
+        "name": "Nee Kallu Choodani",
+        "file": "/static/songs/telugu/romantic/nee_kallu.mp3"
+      },
+      {
+        "name": "Vintunnava",
+        "file": "/static/songs/telugu/romantic/vintunnava.mp3"
+      },
+      {
+        "name": "Adhento Gaani",
+        "file": "/static/songs/telugu/romantic/adhento_gaani.mp3"
+      },
+      {
+        "name": "Oohale Oohale",
+        "file": "/static/songs/telugu/romantic/oohale_oohale.mp3"
+      },
+      {
+        "name": "Priyathama Priyathama",
+        "file": "/static/songs/telugu/romantic/priyathama_priyathama.mp3"
+      },
+      {
+        "name": "Neeli Neeli Aakasam",
+        "file": "/static/songs/telugu/romantic/neeli_neeli_aakasam.mp3"
+      },
+      {
+        "name": "Ee Velalo Neevu",
+        "file": "/static/songs/telugu/romantic/ee_velalo_neevu.mp3"
+      },
+      {
+        "name": "Yuvathaku Palikina Prema",
+        "file": "/static/songs/telugu/romantic/yuvathaku_palikina_prema.mp3"
+      }
+    ],
+    "energetic": [
+      {
+        "name": "Jai Ho Janatha",
+        "file": "/static/songs/telugu/energetic/jai_ho_janatha.mp3"
+      },
+      {
+        "name": "Dhivara",
+        "file": "/static/songs/telugu/energetic/dhivara.mp3"
+      },
+      {
+        "name": "Rangasthalana",
+        "file": "/static/songs/telugu/energetic/rangasthalana.mp3"
+      },
+      {
+        "name": "Sarrainodu Title Song",
+        "file": "/static/songs/telugu/energetic/sarrainodu_title.mp3"
+      },
+      {
+        "name": "Katamarayudu",
+        "file": "/static/songs/telugu/energetic/katamarayudu.mp3"
+      },
+      {
+        "name": "Pratidhwani",
+        "file": "/static/songs/telugu/energetic/pratidhwani.mp3"
+      },
+      {
+        "name": "Ala Vaikunta Title Song",
+        "file": "/static/songs/telugu/energetic/ala_vaikunta_title.mp3"
+      },
+      {
+        "name": "Jai Lava Kusa",
+        "file": "/static/songs/telugu/energetic/jai_lava_kusa.mp3"
+      },
+      {
+        "name": "Saaho Bang",
+        "file": "/static/songs/telugu/energetic/saaho_bang.mp3"
+      },
+      {
+        "name": "Dandanayyaa",
+        "file": "/static/songs/telugu/energetic/dandanayyaa.mp3"
+      }
+    ],
+    "relaxed": [
+      {
+        "name": "Maate Vinadhuga",
+        "file": "/static/songs/telugu/relaxed/maate_vinadhuga.mp3"
+      },
+      {
+        "name": "Oopiri Aagadu",
+        "file": "/static/songs/telugu/relaxed/oopiri_aagadu.mp3"
+      },
+      {
+        "name": "Telusaa Telusaa",
+        "file": "/static/songs/telugu/relaxed/telusaa_telusaa.mp3"
+      },
+      {
+        "name": "Yamaho Yama",
+        "file": "/static/songs/telugu/relaxed/yamaho_yama.mp3"
+      },
+      {
+        "name": "Kalusukovalani",
+        "file": "/static/songs/telugu/relaxed/kalusukovalani.mp3"
+      },
+      {
+        "name": "Manasaa Manasaa",
+        "file": "/static/songs/telugu/relaxed/manasaa_manasaa.mp3"
+      },
+      {
+        "name": "Naa Gundello",
+        "file": "/static/songs/telugu/relaxed/naa_gundello.mp3"
+      },
+      {
+        "name": "Pedave Palikina",
+        "file": "/static/songs/telugu/relaxed/pedave_palikina.mp3"
+      },
+      {
+        "name": "Ee Velalo",
+        "file": "/static/songs/telugu/relaxed/ee_velalo.mp3"
+      },
+      {
+        "name": "O Priyathama",
+        "file": "/static/songs/telugu/relaxed/o_priyathama.mp3"
+      }
+    ]
+  }
+}
